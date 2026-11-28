@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark App</title>
+    <link rel="stylesheet" href="./bt05.css" />
+  </head>
+  <body>
+    <div class="app">
+      <button type="button" id="open-modal-btn" class="add-btn">ADD BOOKMARK</button>
+      <div id="bookmark-list" class="bookmark-list"></div>
+    </div>
+
+    <div id="bookmark-modal" class="modal hidden">
+      <div class="modal-box">
+        <div class="modal-header">
+          <h3>Add Bookmark</h3>
+          <button type="button" id="close-modal-btn" class="close-btn">&times;</button>
+        </div>
+
+        <form id="bookmark-form" class="modal-body">
+          <div class="field">
+            <label for="website-name">Website Name</label>
+            <input type="text" id="website-name" />
+          </div>
+
+          <div class="field">
+            <label for="website-url">Website URL</label>
+            <input type="text" id="website-url" />
+          </div>
+
+          <button type="submit" class="save-btn">Save</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="./bt05.js"></script>
+  </body>
+</html>

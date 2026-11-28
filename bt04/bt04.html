@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="./bt04.css" />
+  </head>
+  <body>
+    <div class="todo-card">
+      <h1>Todo App</h1>
+
+      <div class="input-row">
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="Add your new todo"
+        />
+        <button type="button" id="add-btn" aria-label="Thêm công việc">+</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+
+      <div class="todo-footer">
+        <span id="pending-count">You have 0 pending tasks</span>
+        <button type="button" id="clear-all-btn">Clear All</button>
+      </div>
+    </div>
+
+    <script src="./bt04.js"></script>
+  </body>
+</html>
